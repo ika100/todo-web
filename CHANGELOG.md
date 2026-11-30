@@ -1,3 +1,10 @@
+## [0.1.2] — 2026-11-30
+
+Tagged commit: 4d3f008
+
+### Bug Fixes
+- fix(docker): drop npm and corepack from the runtime image (#24) (4d3f008)
+
 ## [0.1.1] — 2026-11-30
 
 Tagged commit: c218916
