@@ -1,3 +1,10 @@
+## [0.1.1] — 2026-11-30
+
+Tagged commit: c218916
+
+### Bug Fixes
+- fix(docker): upgrade OS packages in the runtime image (#22) (c218916)
+
 ## [0.1.0] — 2026-11-30
 
 Tagged commit: 0172773
