@@ -22,6 +22,9 @@ LABEL org.opencontainers.image.source="https://github.com/ika100/todo-web" \
       org.opencontainers.image.description="Web frontend for the todo app"
 WORKDIR /app
 
+# Patched OS packages on every build, so the release image scan does not depend on how old the base image tag is.
+RUN apt-get update && apt-get upgrade -y --no-install-recommends && rm -rf /var/lib/apt/lists/*
+
 ENV NODE_ENV=production \
     NEXT_TELEMETRY_DISABLED=1 \
     PORT=3000 \
